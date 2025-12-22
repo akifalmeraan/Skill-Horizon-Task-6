@@ -42,7 +42,7 @@ Open the link to see exposed data.
 
 Found id/password
  https://admin:password123@dev.infosecadventures.com
-
+.
 
 
 
